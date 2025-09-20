@@ -1,0 +1,2 @@
+Required libraries - kagglehub (for retrieving the dataset), tensorflow (for model training), numpy and pandas (for data loading), matplotlib (for plotting result graphs)
+The libraries can be installed using - pip install kagglehub tensorflow numpy pandas matplotlib
